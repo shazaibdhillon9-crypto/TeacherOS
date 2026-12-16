@@ -1,0 +1,117 @@
+Nexora TeacherOS - Subject Edition 2.2.2
+=======================================
+
+WHAT YOU RECEIVED
+  TeacherOS-Blank.html  - empty workspace for your real records
+  TeacherOS-Demo.html   - same app with three fictional students, to explore
+  Open either file by double-clicking it. Use a desktop browser that
+  allows local HTML and storage, such as Chrome or Edge. All app
+  libraries are embedded. No account or server is required.
+  (Extract the ZIP first; do not run it from inside the ZIP.)
+
+FIRST 10 MINUTES (Blank copy)
+  1. Students: add each student once. An ID is created for you.
+  2. Subject Management: add every subject once.
+  3. Student Subjects: pick a student, tick subjects, "Assign subjects".
+  4. Attendance Sheet: choose a class and date, mark everyone, Save.
+  5. Gradebook: choose student, subject, score and maximum, Save.
+  6. Dashboard and Visualization Studio update automatically.
+  7. Settings > Export backup. Do this regularly.
+  The in-app page "Help & Guide" (Settings section) repeats these steps.
+
+CHECK YOUR SETUP
+  Try the Demo first. Save a fictional record, close the browser fully
+  and reopen the same file and browser profile. Confirm that your entry
+  appears. Test Export backup before adding any real records.
+
+  A Saved locally message means the browser returned the written data.
+  Keep only one tab open. If saving fails, keep the tab open, note any
+  unsaved entries separately and check storage permissions or free space.
+  Failed attendance changes stay on the sheet for retry. Export backup
+  contains committed records, not unsaved form entries.
+  If a different tab has saved changes, export any needed backup from
+  that tab first and reload the older tab before re-entering changes.
+
+IMPORTANT: WHERE YOUR DATA LIVES
+  Records are stored inside your web browser on this device. Nothing is
+  uploaded anywhere. They can be lost if you clear browser data, use a
+  private window, switch computer or browser, or move the file to another
+  folder (some browsers treat it as a new site).
+  -> Always keep an Export backup (JSON) somewhere safe.
+  -> Backups contain student information. Store them securely.
+
+EXPORT AND RESTORE
+  CSV is for spreadsheet export only. To transfer a workspace, export
+  a JSON backup containing records. Empty backups are rejected.
+
+MOVING TO A NEW COPY / NEW VERSION
+  Old copy: Settings > Export backup.
+  New copy: Settings > Restore JSON backup. Restore REPLACES the open
+  workspace, so keep your original backup file.
+  Restore checks grade values, thresholds and attendance before writing.
+  If blocked, correct the indicated records in the original workspace
+  and make a fresh backup. Keep the original backup for reference.
+  Older backups without subject assignments rebuild them from Gradebook
+  records; review them after import.
+
+WHAT IS INSIDE (77 pages)
+  Students & classes: Students, Subject Management, Student Subjects,
+    Classes, Seating, Classroom Jobs, Guardians, Accommodations
+  Grades & assessments: Gradebook, Grade Weights, Weighted Scores,
+    Transcript Records, Assignments, Homework, Exams, Projects, Rubrics,
+    Report Card Comments, Portfolio
+  Attendance: Attendance Sheet (whole class at once), Attendance
+  Planning & calendar: Planner, Calendar, Lessons, Timetable, School
+    Schedule, Schedule Exceptions, School Holidays, Curriculum, Units,
+    Learning Objectives, Substitute, Duty Roster
+  Tasks & reminders: Reminders, Tasks, Goals, Monthly Goals, Notes
+  Student support: Interventions, Differentiation, Reading Log, Feedback,
+    Behavior Log, Participation, Awards, Incident Reports, Book Checkout
+  Communication: Communication, Parent Meetings, Contact Log, Meetings,
+    School Events, Field Trips, Emergency Notes
+  Tutor CRM: Clients, Sessions, Followups
+  Finance & resources: Business Analytics, Invoices, Payments, Budget,
+    Inventory, Supply Wishlist, Purchase Log, Resources
+  Reports & tools: Reports, Advanced Tools, Toolkit, Professional
+    Development, Reflections, Weekly Review, Bulletin Boards
+  Overview: Dashboard, Visualization Studio (14 datasets x 9 views,
+    6 colour themes), Legacy Dashboard
+
+GOOD TO KNOW
+  - Late counts as attended in all attendance percentages.
+  - Deleting a student also deletes that student's linked records (you
+    are asked to confirm first). Clients that still have sessions,
+    invoices or follow-ups, and invoices that have payments, cannot be
+    deleted until those records are removed.
+  - Date filters exclude grades that have no assessment date.
+  - Reminders appear inside the app only (no phone notifications).
+  - CSV exports use UTF-8 with a marker for non-English names.
+  - Phones: tap the Menu button to open the navigation.
+  - Do not enter data you are not permitted to store. You are responsible
+    for following your school's and country's student-privacy rules.
+
+GRADE CHECKS
+  Category and subject matching in weighted reports ignores letter case
+  and surrounding spaces. Use one weight per subject and category. Grades
+  with unmatched categories are flagged. Missing points are excluded
+  from GPA until you enter them. A recorded zero still counts.
+
+DELETE A RECORD
+  Press Delete on the row, check the name and linked record count, then
+  choose Confirm Delete. Cancel keeps the record. If another tab saved
+  changes, check the latest data there, then reload before trying again.
+  Keep a JSON backup before deleting student records.
+
+DATA NOTES
+  Use Attendance to delete individual records. Not marked on the class
+  sheet skips a student. Resolve old duplicates in Attendance before
+  saving a class. A grade average is earned points / possible points.
+  Outstanding totals sum unpaid amounts for individual invoices.
+
+  To migrate, keep the original backup. Restore checks student, client
+  and invoice links and may reject incomplete records. Repair missing
+  links in the original workspace before exporting again. If a saved
+  workspace cannot be read, check Settings > Export backup for a raw
+  recovery copy before trying to restore. Do not clear browser data.
+
+  See LICENSE-NOTICES.txt for bundled software notices.
